@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Things To Do in Philly (Next 30 Days)</title>
+
+  <!-- Week 7 Accessibility (what I checked)
+    - I added a skip link so keyboard users can jump to the main content.
+    - I made the link text clear (not just "click here").
+    - I used <header> <nav> <main> <aside> <footer> so screen readers can understand the layout.
+    - I made sure the colors are easy to read (dark text on light background).
+    Tools I used:
+    - Chrome Lighthouse accessibility check
+    - WebAIM contrast checker
+  -->
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="layout">
+    <header class="header">
+      <h1>Things To Do in Philly (Next 30 Days)</h1>
+      <p class="subtitle">Three events with dates, times, locations, and ticket links.</p>
+
+      <div class="note">
+        <h2>Ramadan is coming 🌙</h2>
+        <p>
+          Ramadan is a special month for Muslims. People fast from sunrise to sunset, pray more,
+          and try to do extra good deeds. I included an iftar event because it’s a nice community event.
+        </p>
+      </div>
+    </header>
+
+    <nav class="nav" aria-label="Page navigation">
+      <ul>
+        <li><a href="#ramadan">Ramadan Event</a></li>
+        <li><a href="#flowershow">Flower Show</a></li>
+        <li><a href="#flyers">Flyers Game</a></li>
+      </ul>
+    </nav>
+
+    <main class="content" id="main">
+      <section class="card" id="ramadan">
+        <h2>Philadelphia City Hall Iftar Dinner</h2>
+
+        <ul class="details">
+          <li><strong>Date:</strong> <time datetime="2026-02-27">Friday, Feb 27, 2026</time></li>
+          <li><strong>Time:</strong> Check the ticket page for the schedule</li>
+          <li><strong>Location:</strong> Philadelphia City Hall, Philadelphia, PA</li>
+        </ul>
+
+        <p>
+          Iftar is the meal people eat to break the fast at sunset. I think it’s a welcoming event and good for the community.
+        </p>
+
+        <a class="btn" href="https://www.ticketleap.events/tickets/prefiftar2026/pref-iftar-2026-239654668" target="_blank" rel="noopener">
+          Register / Tickets <span class="newtab">(opens in new tab)</span>
+        </a>
+
+        <!-- How I found this event:
+          I found it from the Ticketleap listing page for the event.
+        -->
+      </section>
+
+      <section class="card" id="flowershow">
+        <h2>2026 PHS Philadelphia Flower Show</h2>
+
+        <ul class="details">
+          <li><strong>Date:</strong> <time datetime="2026-02-28">Feb 28</time> – <time datetime="2026-03-08">Mar 8, 2026</time></li>
+          <li><strong>Time:</strong> Varies by day (official site)</li>
+          <li><strong>Location:</strong> Pennsylvania Convention Center, Philadelphia, PA</li>
+        </ul>
+
+        <p>
+          This event has big flower displays and gardens. It’s a good option if you like photos and walking around.
+        </p>
+
+        <a class="btn" href="https://phsonline.org/the-flower-show" target="_blank" rel="noopener">
+          Official Info + Tickets <span class="newtab">(opens in new tab)</span>
+        </a>
+
+        <!-- How I found this event:
+          I used the official PHS Flower Show website.
+        -->
+      </section>
+
+      <section class="card" id="flyers">
+        <h2>Philadelphia Flyers vs. Boston Bruins</h2>
+
+        <ul class="details">
+          <li><strong>Date:</strong> <time datetime="2026-02-28">Saturday, Feb 28, 2026</time></li>
+          <li><strong>Time:</strong> <time datetime="2026-02-28T15:00">3:00 PM</time></li>
+          <li><strong>Location:</strong> Xfinity Mobile Arena, Philadelphia, PA</li>
+        </ul>
+
+        <p>
+          A hockey game is fun even if you don’t know all the rules. The crowd energy makes it exciting.
+        </p>
+
+        <a class="btn" href="https://www.ticketmaster.com/philadelphia-flyers-vs-boston-bruins-philadelphia-pennsylvania-02-28-2026/event/300062EFA9843497" target="_blank" rel="noopener">
+          Tickets <span class="newtab">(opens in new tab)</span>
+        </a>
+
+        <!-- How I found this event:
+          I found it using Ticketmaster for Flyers home games.
+        -->
+      </section>
+    </main>
+
+    <aside class="sidebar">
+      <h2>Quick Notes</h2>
+      <ul>
+        <li>Layout uses CSS Grid (simple).</li>
+        <li>Buttons have clear focus outlines for keyboard users.</li>
+        <li>I kept fonts/colors easy to read.</li>
+      </ul>
+    </aside>
+
+    <footer class="footer">
+      <p>Week 7 Accessible Redesign • Repo: Week7Accessibility • GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
